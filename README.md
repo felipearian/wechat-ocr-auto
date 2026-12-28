@@ -2,6 +2,12 @@
 
 Automacao para monitorar imagens de comprovantes do WeChat Desktop, extrair dados com OCR e gravar no destino configurado.
 
+## Veja funcionando
+
+O painel de status (`wechat_status_web.py`) com comprovantes de exemplo: a fila esvazia, cada comprovante sai com cliente, banco e valor lidos pelo OCR e o log mostra a linha gravada na planilha. Clientes, valores e arquivos são inventados; a gravação não usou o WeChat nem dados reais.
+
+![Painel WeChat OCR processando a fila de comprovantes](docs/images/gifs/painel.gif)
+
 ## O que este projeto faz
 - Monitora `WeChat Files/.../FileStorage` em tempo real.
 - Processa novas imagens/comprovantes.
